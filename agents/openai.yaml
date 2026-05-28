@@ -1,0 +1,7 @@
+interface:
+  display_name: "Literature PDF Downloader"
+  short_description: "Download papers and SI using local naming"
+  default_prompt: "Use $literature-pdf-downloader to download this paper, all supplementary files, and rename them with year, journal abbreviation, and a concise Chinese topic."
+
+policy:
+  allow_implicit_invocation: true
