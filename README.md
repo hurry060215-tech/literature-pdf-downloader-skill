@@ -21,7 +21,7 @@ This skill helps Codex handle literature-download tasks end to end:
 Main papers use:
 
 ```text
-<year><journal-abbrev> <concise Chinese topic>.pdf
+YYYYJournalAbbrev ConciseChineseTopic.pdf
 ```
 
 Examples:
@@ -35,10 +35,10 @@ Examples:
 Supporting files use:
 
 ```text
-SI-<main-paper-basename>-s001.pdf
-SI-<main-paper-basename>-s002-figures.pdf
-SI-<main-paper-basename>-s003-table.xlsx
-SI-<main-paper-basename>-s004-data.zip
+SI-MainPaperBasename-s001.pdf
+SI-MainPaperBasename-s002-figures.pdf
+SI-MainPaperBasename-s003-table.xlsx
+SI-MainPaperBasename-s004-data.zip
 ```
 
 Journal names are abbreviated, for example:
@@ -118,4 +118,3 @@ The script prefers `pdfplumber` and falls back to PyMuPDF if available.
 └── scripts/
     └── inspect_pdf.py
 ```
-
